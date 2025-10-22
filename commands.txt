@@ -1,0 +1,10 @@
+1. git init - Initialize a new Git repository
+2. git clone - Clone an existing repository
+3. git status - Show current status of repository
+4. git add - Stage changes for commit
+5. git commit - Commit changes with a message
+6. git push - Push changes to remote repository
+7. git pull - Fetch and merge changes from remote
+8. git branch - List and manage branches
+9. git checkout - Switch between branches
+10. git merge - Merge changes from another branch
